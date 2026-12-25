@@ -1,6 +1,6 @@
 # Download stats
 
-Updated 2026-12-24 (UTC) by the Download stats workflow. Counts are GitHub's per-file download counters.
+Updated 2026-12-25 (UTC) by the Download stats workflow. Counts are GitHub's per-file download counters.
 
 **34 installs, 8 updates** across all releases.
 
@@ -10,6 +10,7 @@ Installs are downloads of `OoTRando.exe` (the download page and direct links). U
 
 | Day | New installs | New updates |
 | --- | ---: | ---: |
+| 2026-12-25 | 0 | 0 |
 | 2026-12-24 | 2 | 0 |
 | 2026-12-23 | 0 | 0 |
 | 2026-12-22 | 0 | 0 |
@@ -39,7 +40,6 @@ Installs are downloads of `OoTRando.exe` (the download page and direct links). U
 | 2026-11-26 | 1 | 0 |
 | 2026-11-25 | 1 | 0 |
 | 2026-11-24 | 0 | 0 |
-| 2026-11-23 | 0 | 1 |
 
 ## By release
 
